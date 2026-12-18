@@ -6,7 +6,7 @@ at the top (y = board height). Part heights are assumptions (HEIGHT), logo polyg
 """
 import json, math, re, sys
 
-PCB = sys.argv[1] if len(sys.argv) > 1 else "../Hardware/SmartMeter.kicad_pcb"   # path of the v2.1 KiCad file
+PCB = sys.argv[1] if len(sys.argv) > 1 else "../Hardware/Version 2.1/SmartMeter.kicad_pcb"   # path of the v2.1 KiCad file
 t = open(PCB).read()
 X0, X1, Y0, Y1 = 97.536, 163.83, 29.464, 76.708   # Edge.Cuts outline (KiCad coordinates)
 HEIGHT = {"J1": 12.0, "J2": 12.0, "Q1": 5.5, "Q2": 5.5, "D3": 9.0, "U1": 16.0, "J3": 9.0, "JP1": 9.0, "SW1": 6.0}
